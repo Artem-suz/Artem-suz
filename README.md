@@ -1,14 +1,14 @@
 ### Hello there! 
 ### Contact me
-- 💻 Tg: @Artsuz
+- 💻 Tg: [@Artsuz](https://t.me/Artsuz)
 - ✉️ Email: kudirev@mail.ru
 - 📮 LinkedIn: www.linkedin.com/in/suzart
 <br />
 
 ### Frontend:
 [![TypeScript](https://shields.io/badge/-TypeScript-282c34?logo=typescript&style=for-the-badge&logoColor=3178C6)](https://www.typescriptlang.org/)
-[![React](https://shields.io/badge/-React-282c34?logo=react&style=for-the-badge&logoColor=61DAFB)](https://reactjs.org/)
 [![Vue](https://shields.io/badge/-Vue-282c34?logo=vuedotjs&style=for-the-badge&logoColor=4FC08D)](https://vuejs.org/)
+[![React](https://shields.io/badge/-React-282c34?logo=react&style=for-the-badge&logoColor=61DAFB)](https://reactjs.org/)
 [![Gulp](https://shields.io/badge/-Gulp-282c34?logo=gulp&style=for-the-badge&logoColor=CF4647)](https://gulpjs.com/)
 [![SASS](https://shields.io/badge/-Sass-282c34?logo=sass&style=for-the-badge&logoColor=CF4647)](https://sass-scss.ru/)
 
